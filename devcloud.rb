@@ -5,21 +5,21 @@
 class Devcloud < Formula
   desc "Local development companion for cloud-native apps"
   homepage "https://github.com/skyoo2003/devcloud"
-  version "1.4.0"
+  version "1.5.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/skyoo2003/devcloud/releases/download/v1.4.0/devcloud_1.4.0_darwin_amd64.tar.gz"
-      sha256 "543b15e9bf513bee336647aa9b5ec9ba5a7438ecb0ee302ca46a6564b268503c"
+      url "https://github.com/skyoo2003/devcloud/releases/download/v1.5.0/devcloud_1.5.0_darwin_amd64.tar.gz"
+      sha256 "8e69d0a1a37fee2329af6ac772fad3220eea7f1f76e2faeeace1e6717d34f357"
 
       define_method(:install) do
         bin.install "devcloud"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/skyoo2003/devcloud/releases/download/v1.4.0/devcloud_1.4.0_darwin_arm64.tar.gz"
-      sha256 "d9d39483631b298f93246138438ee30f33f5dd4d774b4362a0be9ef7393082bc"
+      url "https://github.com/skyoo2003/devcloud/releases/download/v1.5.0/devcloud_1.5.0_darwin_arm64.tar.gz"
+      sha256 "ce138309e84b6879cd83c5cb7870c6f3f2f9053794e96566535d6cbf26cc3048"
 
       define_method(:install) do
         bin.install "devcloud"
@@ -29,15 +29,15 @@ class Devcloud < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skyoo2003/devcloud/releases/download/v1.4.0/devcloud_1.4.0_linux_amd64.tar.gz"
-      sha256 "bee30611451389d95a56b04ff34ed645d9858d2ebac6e86ba76869becbf3b435"
+      url "https://github.com/skyoo2003/devcloud/releases/download/v1.5.0/devcloud_1.5.0_linux_amd64.tar.gz"
+      sha256 "f640656ae851496612de59e948851763c23baf05ede7e740491c22ed755411ab"
       define_method(:install) do
         bin.install "devcloud"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skyoo2003/devcloud/releases/download/v1.4.0/devcloud_1.4.0_linux_arm64.tar.gz"
-      sha256 "488c8390f48ea96fcf8e52858d3d336c32a8ed292fcbc8ee3d44cd7f8affad64"
+      url "https://github.com/skyoo2003/devcloud/releases/download/v1.5.0/devcloud_1.5.0_linux_arm64.tar.gz"
+      sha256 "6fc2b8e8474a802afe11f8051ac00ef4090502ff19a5b0a66c2d40a69d456021"
       define_method(:install) do
         bin.install "devcloud"
       end
