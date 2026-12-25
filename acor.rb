@@ -5,13 +5,13 @@
 class Acor < Formula
   desc "Aho-Corasick multi-pattern string matching on Redis or Valkey"
   homepage "https://github.com/skyoo2003/acor"
-  version "1.8.1"
+  version "1.9.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/skyoo2003/acor/releases/download/v1.8.1/acor_1.8.1_darwin_amd64.tar.gz"
-      sha256 "af5da1f4bd9a45741765275189adc3d41335de0a909fc6b9f28622b4f9aba0f8"
+      url "https://github.com/skyoo2003/acor/releases/download/v1.9.0/acor_1.9.0_darwin_amd64.tar.gz"
+      sha256 "018b6906481835b461760ebbda2036bcb29edd50f48d39b5d585221155061af7"
 
       define_method(:install) do
         bin.install "acor"
@@ -22,8 +22,8 @@ class Acor < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/skyoo2003/acor/releases/download/v1.8.1/acor_1.8.1_darwin_arm64.tar.gz"
-      sha256 "524e27189bcc8f857be18f5835bda5592409e06d05d20c95515b28b49bb58190"
+      url "https://github.com/skyoo2003/acor/releases/download/v1.9.0/acor_1.9.0_darwin_arm64.tar.gz"
+      sha256 "ebef14b9557c5c80408e679b7548f432a6137ae9f51c1ed330f1f0250afb2ab8"
 
       define_method(:install) do
         bin.install "acor"
@@ -37,8 +37,8 @@ class Acor < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skyoo2003/acor/releases/download/v1.8.1/acor_1.8.1_linux_amd64.tar.gz"
-      sha256 "99dc981f6f514f5575296002d3d66e1c3cebe1ba3e0f2e148cc388ad51af95c8"
+      url "https://github.com/skyoo2003/acor/releases/download/v1.9.0/acor_1.9.0_linux_amd64.tar.gz"
+      sha256 "a4179f39187124858dacaec40a392730de46b203b1cbaabf46d2a6d93148d68f"
       define_method(:install) do
         bin.install "acor"
         # A bottle contains the installed prefix, not the archive it was built from,
@@ -48,8 +48,8 @@ class Acor < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skyoo2003/acor/releases/download/v1.8.1/acor_1.8.1_linux_arm64.tar.gz"
-      sha256 "a2ebd5ecd6360c9aaa4f9d51ae5d0a04e90250f5e258eb1afa87e0851abfe9f6"
+      url "https://github.com/skyoo2003/acor/releases/download/v1.9.0/acor_1.9.0_linux_arm64.tar.gz"
+      sha256 "70fa3730d8333e999d0fccfce65642fe988a51d2400efa92bc5f84daa580d229"
       define_method(:install) do
         bin.install "acor"
         # A bottle contains the installed prefix, not the archive it was built from,
